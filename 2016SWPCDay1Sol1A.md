@@ -24,4 +24,4 @@ int main(int argc, char **argv) {
     
     printf("%u %u %u\n", i, j, maxCycle);
 }
-``` c++
+``` 
