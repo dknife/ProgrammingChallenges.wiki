@@ -6,7 +6,7 @@
 
 1일차 강의 노트 
 
-[[문제 1|2016SWPCDay1Prob1]]
+[[문제 1. 3n+1 문제|2016SWPCDay1Prob1]]
 
 
 Day 2
