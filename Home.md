@@ -1,6 +1,10 @@
-Welcome to the ProgrammingChallenges wiki!
+2016년 1월 4일 - 1월 8일 
 
-Day 1
+소프트웨어 역량 강화 특강 - 알고리즘 문제 풀이
+
+== Day 1 - 문제 풀이의 이해 ==
+
+문제 1
 
 Day 2
 
