@@ -5,9 +5,7 @@
 
 double power(double base, unsigned int exponent) {
     double result=1.0;
-    for(unsigned int n=0; n<exponent; n++) {
-        result *= base;
-    }
+    for(unsigned int n=0; n<exponent; n++) result *= base;
     return result;
 }
 
