@@ -40,6 +40,9 @@
 
 [[풀이 5B. 배열 두 개로 구현하기|2016SWPCDay1Sol5B]]
 
+[[풀이 5C. 메모리 낭비 없이 구현|2016SWPCDay1Sol5C]]
+
+
 Day 2
 
 Day 3
