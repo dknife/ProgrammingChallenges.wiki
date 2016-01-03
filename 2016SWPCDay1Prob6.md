@@ -27,12 +27,17 @@ No Solution
 ### 입력
 
 3
+
 vtz ud xnm xugm itr pyy jttk gmv xt otgm xt xnm puk ti xnm fprxq
+
 xnm ceuob lrtzv ita hegfd tsmr xnm ypwq ktj
+
 frtjrpgguvj otvxmdxd prm iev prmvx xnmq
 
 ### 출력
 
 now is the time for all good men to come to the aid of the party
+
 the quick brown fox jumps over the lazy dog
+
 programming contests are fun arent they
