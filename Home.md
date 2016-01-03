@@ -36,6 +36,8 @@
 
 [[문제설명|2016SWPCDay1Prob5]]
 
+[[풀이 5A. 배열 두 개로 구현하기|2016SWPCDay1Sol5A]]
+
 
 Day 2
 
