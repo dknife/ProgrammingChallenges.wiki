@@ -33,7 +33,7 @@ int main(int argc, char **argv) {
 }
 
 bool matchCheck(char *known, char *input) {
-    int len = strlen(input)-1; // removing new line character
+    int len = strlen(input)-1; // removing one invisible character
     if(strlen(known)!=len) return false;
     
     for(int i=0; i<26; i++) { coding[i] = decoding[i] = '\0'; }
