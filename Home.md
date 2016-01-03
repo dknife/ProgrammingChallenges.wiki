@@ -47,6 +47,8 @@
 
 [[문제설명|2016SWPCDay1Prob6]]
 
+[[풀이 6A. 메모리 낭비 없이 구현|2016SWPCDay1Sol6A]]
+
 Day 2
 
 Day 3
