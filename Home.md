@@ -43,6 +43,10 @@
 [[풀이 5C. 메모리 낭비 없이 구현|2016SWPCDay1Sol5C]]
 
 
+### 문제 6. 암호깨기 II (Crypt Kicker II)
+
+[[문제설명|2016SWPCDay1Prob6]]
+
 Day 2
 
 Day 3
