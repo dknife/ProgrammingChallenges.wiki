@@ -21,7 +21,7 @@
 
 ### 문제 1. 3n+1 문제
 
-####[[문제설명|2016SWPCDay1Prob1]]
+####[[문제설명 보기|2016SWPCDay1Prob1]]
 
 [[풀이 1A. 반복문만 이용하기|2016SWPCDay1Sol1A]]
 
@@ -47,7 +47,7 @@
 
 ### 문제 5. 유쾌한 점퍼(Jolly Jumpers)
 
-[[문제설명|2016SWPCDay1Prob5]]
+####[[문제설명 보기|2016SWPCDay1Prob5]]
 
 [[풀이 5A. 배열 두 개로 구현하기|2016SWPCDay1Sol5A]]
 
@@ -58,13 +58,13 @@
 
 ### 문제 6. 암호깨기 II (Crypt Kicker II)
 
-[[문제설명|2016SWPCDay1Prob6]]
+####[[문제설명 보기|2016SWPCDay1Prob6]]
 
 [[풀이 6A. 암호 깨기 풀이|2016SWPCDay1Sol6A]]
 
 ### 문제 7. 프로그래밍 챌린지: 비토와 친척들(Vito's Family)
 
-[[문제설명|2016SWPCDay1Prob7]]
+####[[문제설명 보기|2016SWPCDay1Prob7]]
 
 [[풀이 7A. 버블소트를 이용한 풀이|2016SWPCDay1Sol7A]]
 
