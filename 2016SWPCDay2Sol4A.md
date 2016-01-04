@@ -3,9 +3,10 @@
 
 #define MAXDATA 1000
 
-int partition(int *arr, int left, int right, int pivot) {
+int partition(int *arr, int left, int right) {
 	int i = left;
 	int j = right;
+	int pivot = arr[left];
 	while(i < j) {
 		while(arr[i]<=pivot && i<=right) i++;
 		while(arr[j]>pivot && j>= left) j--;
@@ -16,8 +17,7 @@ int partition(int *arr, int left, int right, int pivot) {
 }
 void quickSort(int *arr, int left, int right) {
 	if(left>=right) return;
-	int pivot = arr[left];
-	int loc = partition(arr, left, right, pivot);
+	int loc = partition(arr, left, right);
 
 	quickSort(arr, left, loc-1);
 	quickSort(arr, loc+1, right);
@@ -41,5 +41,6 @@ int main(void) {
 		printf("%d ", data[i]);
 	}	printf("\n");
 }
+
 
 ```
