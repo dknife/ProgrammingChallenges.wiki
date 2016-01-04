@@ -4,7 +4,7 @@
 
 ## Day 1 - 문제 풀이의 이해 
 
-1일차 강의 노트(https://github.com/dknife/ProgrammingChallenges/raw/master/LectureNotes/day1.pdf)
+[1일차 강의 노트](https://github.com/dknife/ProgrammingChallenges/raw/master/LectureNotes/day1.pdf)
 
 ### 문제 1. 3n+1 문제
 
@@ -48,6 +48,8 @@
 [[문제설명|2016SWPCDay1Prob6]]
 
 [[풀이 6A. 암호 깨기 풀이|2016SWPCDay1Sol6A]]
+
+### 문제 7. 프로그래밍 챌린지: 비토의 친척
 
 
 ## Day 2 - 데이터의 정렬과 자료구조의 활용
