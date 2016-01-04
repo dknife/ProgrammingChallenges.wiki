@@ -61,6 +61,6 @@ int main(void) {
 	val = remove(queue);
 	printf("removed %d\n", val);
 
-
+	delete queue;
 }
 ```
