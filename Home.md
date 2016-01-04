@@ -4,7 +4,7 @@
 
 ## Day 1 - 문제 풀이의 이해 
 
-1일차 강의 노트(https://github.com/dknife/ProgrammingChallenges/blob/master/LectureNotes/day1.pdf)
+1일차 강의 노트(https://github.com/dknife/ProgrammingChallenges/raw/master/LectureNotes/day1.pdf)
 
 ### 문제 1. 3n+1 문제
 
