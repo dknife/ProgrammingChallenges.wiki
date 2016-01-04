@@ -3,7 +3,7 @@
 
 #define MAXDATA 1000
 
-void bubbleSort(int *arr, int left, int right) {
+void bubbleSort(int arr[], int left, int right) {
 
 	for(int i=right; i>left; i--) {
 		for(int j=left; j<i; j++) {
