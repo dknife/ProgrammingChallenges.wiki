@@ -14,7 +14,7 @@ void bubbleSort(int *arr, int left, int right) {
 	}
 }
 
-```
+
 int main(void) {
 	int n;
 	int data[MAXDATA];
@@ -33,3 +33,4 @@ int main(void) {
 	}	printf("\n");
 }
 
+```
