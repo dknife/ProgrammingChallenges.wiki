@@ -25,11 +25,17 @@ OK를 출력하고, 그렇지 않은 경우에는 Oops를 출력한다.
 ### 입력
 
 How many cities? 6
+
 How many roads? 5
+
 Input road 1: 0 1
+
 Input road 2: 0 2
+
 Input road 3: 0 3
+
 Input road 4: 5 2
+
 Input road 5: 5 4
 
 
