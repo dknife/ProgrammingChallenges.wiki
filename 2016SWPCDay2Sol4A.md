@@ -3,7 +3,7 @@
 
 #define MAXDATA 1000
 
-int partition(int *arr, int left, int right) {
+int partition(int arr[], int left, int right) {
 	int i = left;
 	int j = right;
 	int pivot = arr[left];
@@ -15,7 +15,7 @@ int partition(int *arr, int left, int right) {
 	arr[left]=arr[j]; arr[j]=pivot;
 	return j;
 }
-void quickSort(int *arr, int left, int right) {
+void quickSort(int arr[], int left, int right) {
 	if(left>=right) return;
 	int loc = partition(arr, left, right);
 
