@@ -52,8 +52,6 @@
 
 [[풀이 2-8A. 구현결과|2016SWPCDay2Sol8A]]
 
-[[풀이 2-8A. 구현결과|2016SWPCDay2Sol8A]]
-
 ### 문제 9. 빛, 더 많은 빛(Light, More Light)
 
 ####[[문제설명 보기|2016SWPCDay2Prob9]]
