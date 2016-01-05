@@ -67,7 +67,6 @@ int main(void) {
 		else {
 			nVisitedCities++;
 			visited[curCity] = true;
-			printf("visiting %d\n", curCity);
 			if(nVisitedCities==nCities) break;
 		}
 
