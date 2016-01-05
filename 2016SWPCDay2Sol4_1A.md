@@ -46,7 +46,16 @@ int main() {
 	printf("quickSort started\n");
 	qSort(a2, 0, n-1);
 	printf("quickSort ended\n");
-	
+}
 
+void bubble(int a[], int left, int right) {
+	for(int i=left; i<right; i++) {
+		if(a[i] > a[i+1] ) {
+			swap(a[i], a[i+1]);
+		}
+	}
+}
+void bubbleSort(int a[], int left, int right) {
+	for(int i=right; i>left; i--) bubble(a, 0, i);
 }
 ```
