@@ -6,6 +6,7 @@
 
 ## Day 2 - 데이터의 정렬과 자료구조의 활용
 
+[2일차 강의노트](https://github.com/dknife/ProgrammingChallenges/raw/master/LectureNotes/day2.pdf)
 
 ### 문제 1. 스택을 구현하라.
 
