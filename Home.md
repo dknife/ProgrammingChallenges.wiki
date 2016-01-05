@@ -16,7 +16,9 @@
 
 ####[[문제설명 보기|2016SWPCDay3Prob3]]
 
-[[풀이 3-3A. 구현결과|2016SWPCDay3Sol3A]]
+[[풀이 3-3A. 구현결과 (dfs with stack)|2016SWPCDay3Sol3A]]
+
+[[풀이 3-3B. 구현결과 (bfs with queue)|2016SWPCDay3Sol3B]]
 
 ---------------------------
 
