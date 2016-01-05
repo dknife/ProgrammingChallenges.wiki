@@ -57,8 +57,6 @@ int main(void) {
 	}
 
 	// traverse
-	bool bConnected = true;
-
 	int curCity = 0;
 	int nVisitedCities = 1;
 	visited[curCity] = true;
@@ -83,9 +81,8 @@ int main(void) {
 			stack.push(curCity);
 		}
 	}
-	printf("nVisited = %d\n", nVisitedCities);
 
-	printf("cities are %s\n", bConnected?"connected":"disconnected");
+	printf("%s\n", nVisitedCities==nCities?"OK":"Ooops");
 
 }
 ```
