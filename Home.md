@@ -44,6 +44,7 @@
 
 [[풀이 2-5A. 구현결과|2016SWPCDay2Sol5A]]
 
+[[풀이 2-5B. 구현결과(Quick sort에 사용된 partition을 이용한 풀이)|2016SWPCDay2Sol5B]]
 
 ### 문제 6. 비토와 친척들(Vito's Family) 새로 풀기
 
