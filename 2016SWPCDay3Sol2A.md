@@ -1,5 +1,7 @@
 ``` c++
 #include <stdio.h>
+#include <stdlib.h>
+
 #define MAXDATA 1000
 #define ERROR -100000000
 class Heap {
@@ -17,7 +19,10 @@ public:
         storage[loc] = data;
         while(loc>0) {
             int parent = (loc-1)/2;
-            if(storage[loc]<storage[parent]) { int t = storage[loc]; storage[loc] = storage[parent]; storage[parent] = t; }
+            if(storage[loc]<storage[parent]) { 
+				int t = storage[loc]; storage[loc] = storage[parent]; storage[parent] = t; 
+				loc = parent;
+			}
             else break;
         }
     }
@@ -44,27 +49,29 @@ public:
     }
 };
 
+void printArr(int a[], int left, int right) {
+	for(int i=left; i<=right; i++) {
+		printf("[%d]",a[i]);
+	}	printf("\n");
+}
+
 int main(void) {
     Heap myHeap;
+	int n;
+	int arr[MAXDATA];
 
-    myHeap.add(1);
-    myHeap.add(6);
-    myHeap.add(10);
-    myHeap.add(3);
-    myHeap.add(2);
+    printf("how many elements? ");
+	scanf("%d", &n);
+	for(int i=0;i<n;i++) {
+		arr[i] = rand()%MAXDATA;
+	}	
 
-    printf("removed = %d\n", myHeap.remove());
-    printf("removed = %d\n", myHeap.remove());
-    printf("removed = %d\n", myHeap.remove());
-    printf("removed = %d\n", myHeap.remove());
-    printf("removed = %d\n", myHeap.remove());
-    printf("removed = %d\n", myHeap.remove());
+	printArr(arr, 0, n-1);
 
-    myHeap.add(10);
-    myHeap.add(5);
-    myHeap.add(4);
+	for(int i=0;i<n;i++) myHeap.add(arr[i]);
+	for(int i=0;i<n;i++) arr[i]=myHeap.remove();
 
-    printf("removed = %d\n", myHeap.remove());
+	printArr(arr, 0, n-1);
 
 }
 ```
