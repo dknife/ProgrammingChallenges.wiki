@@ -33,6 +33,8 @@ i, j는 모두 0에서 n-1까지의 범위에 있으며, r은 1보다 큰 양의
 
 How many cities? 6
 
+To which city? 4
+
 How many roads? 8
 
 Input road 1: 0 1 1
@@ -55,12 +57,4 @@ Input road 8: 1 4 10
 
 ### 출력
 
-0 1
-
-2 5
-
-2 3
-
-3 4
-
-1 4
+11
