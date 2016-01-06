@@ -4,6 +4,8 @@
 
 ## Day 3 - 그래프와 트리, 탐욕기법
 
+[3일차 강의노트](https://github.com/dknife/ProgrammingChallenges/blob/master/LectureNotes/day3.pdf)
+
 ### 문제 1. Heap을 구현해 보자.
 
 [[풀이 3-1A. 구현결과|2016SWPCDay2Sol7A]]
