@@ -14,7 +14,7 @@ int partition(int a[], int left, int right) {
     int pivot = a[left];
     while(i < j) {
         while(a[i]<=pivot && i<=right) i++;
-        while(a[j]>pivot && j>= left) j--;
+        while(a[j]>pivot && j> left) j--;
 		if(i<j) { swap(a[i], a[j]); }
     } 
     swap(a[left], a[j]);
