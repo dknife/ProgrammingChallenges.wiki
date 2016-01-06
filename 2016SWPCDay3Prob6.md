@@ -88,8 +88,12 @@ Mack
 
 ### 출력
 
+Eisner
+
+Windsor
+
 Lancelot
 
-Nixon
+Earl
 
 Yertle
