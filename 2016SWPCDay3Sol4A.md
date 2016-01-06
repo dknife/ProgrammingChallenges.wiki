@@ -22,7 +22,7 @@ int partition(ROAD arr[], int left, int right) {
 	int pivot = arr[left].risk;
 	while(i < j) {
 		while(arr[i].risk<=pivot && i<=right) i++;
-		while(arr[j].risk>pivot && j>= left) j--;
+		while(arr[j].risk>pivot && j> left) j--;
 		if(i<j) { ROAD t=arr[i]; arr[i]=arr[j]; arr[j]=t; }
 	} 
 	ROAD t=arr[left]; arr[left]=arr[j]; arr[j]=t;
