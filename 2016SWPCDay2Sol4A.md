@@ -9,7 +9,7 @@ int partition(int arr[], int left, int right) {
 	int pivot = arr[left];
 	while(i < j) {
 		while(arr[i]<=pivot && i<=right) i++;
-		while(arr[j]>pivot && j>= left) j--;
+		while(arr[j]>pivot && j> left) j--;
 		if(i<j) { int t=arr[i]; arr[i]=arr[j]; arr[j]=t; }
 	} 
 	arr[left]=arr[j]; arr[j]=pivot;
