@@ -22,7 +22,7 @@
 [[풀이 4-2A. 구현결과|2016SWPCDay3Sol5A]] - 수업 이후에 풀이 업로드 예정
 
 
-### 문제 3. 하노이 탑 문제 다시 보기(Hanoi Tower Troubles Again!)
+### 문제 3. 하노이 탑이 또 말썽이다!(Hanoi Tower Troubles Again!)
 
 ####[[문제설명 보기|2016SWPCDay4Prob3]]
 
