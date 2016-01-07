@@ -7,7 +7,7 @@
 하노이 탑 문제를 변형시킨 문제들 중에도 흥미로운 문제들이 많이 있다. 이 문제는 n 개의 기둥과 1부터 무한대까지의 정수가 적혀있는 공에 관한 문제이다. 두 공에 적힌 번호의 합이 완전제곱수(어떤 정수를 제곱한 수)가 아니면 그 두 공 사이에는 서로 맞닿아 있을 수 없을 만큼 큰 척력이 작용한다.
 
 
-<img src=https://github.com/dknife/ProgrammingChallenges/blob/master/LectureNotes/HanoiAgain.PNG height=512>
+<img src=https://github.com/dknife/ProgrammingChallenges/blob/master/LectureNotes/HanoiAgain.PNG>
 
 
 공을 한 번에 하나씩 번호가 커지는 순서로 기둥에 끼우는 게임을 한다. 즉 1번을 끼우고 나서 2번을 끼우고, 그리고 나서 3번을 끼우고 하는 식으로 공을 기둥에 끼운다. 더 이상 서로 밀어내지 않도록 공을 끼울 수 없게 되면 게임이 끝난다. 게임의 목표는 최대한 많은 개수의 공을 끼우는 것이다. 위에 있는 그림에서 기둥이 네 개인 경우에 최대한 많은 공을 끼운 결과가 나와 있다.
