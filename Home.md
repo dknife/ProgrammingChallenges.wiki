@@ -12,6 +12,20 @@
 
 ####[[문제설명 보기|2016SWPCDay5Prob1]]
 
+### 문제 2. 서로 다른 부분열 (Distinct subsequences)
+
+####[[문제설명 보기|2016SWPCDay5Prob2]]
+
+### 문제 3. 여행(Adventures in Moving)
+
+####[[문제설명 보기|2016SWPCDay5Prob2]]
+
+
+### 문제 4. 신입생 관리(Herding Frosh)
+
+####[[문제설명 보기|2016SWPCDay5Prob2]]
+
+
 -------------------------
 
 ## Day 4 - 신장트리, 최단경로, 그리고 탐욕기법
