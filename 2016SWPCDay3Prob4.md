@@ -49,17 +49,17 @@ Input road 7: 3 4 7
 
 Input road 8: 0 3 8
 
-Input road 8: 1 6 9
+Input road 9: 1 6 9
 
-Input road 8: 4 7 10
+Input road 10: 4 7 10
 
-Input road 8: 5 7 11
+Input road 11: 5 7 11
 
-Input road 8: 5 8 12
+Input road 12: 5 8 12
 
-Input road 8: 8 7 13
+Input road 13: 8 7 13
 
-Input road 8: 7 9 14
+Input road 14: 7 9 14
 
 
 
