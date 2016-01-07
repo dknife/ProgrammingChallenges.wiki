@@ -1,4 +1,4 @@
-## 하노이 탑 문제 다시 보기(Hanoi Tower Troubles Again!)
+## 하노이 탑이 또 말썽이다!(Hanoi Tower Troubles Again!)
 
 (문제의 출처 - Programming Challenges 알고리즘 트레이닝 북, 스트븐 스키에나/미구엘 레비야 저, 서환수 역, Springer, 한빛미디어)
 
