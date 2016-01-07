@@ -4,6 +4,8 @@
 
 ## Day 4 - 신장트리, 최단경로, 그리고 탐욕기법
 
+[4일차 강의노트](https://github.com/dknife/ProgrammingChallenges/blob/master/LectureNotes/day4.pdf)
+
 ### 문제 1. 최적의 보급망을 구축하라
 
 ####[[문제설명 보기|2016SWPCDay3Prob4]]
