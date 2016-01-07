@@ -1,4 +1,7 @@
 ``` c++
+// coded by young-min kang (2015)
+// tongmyong university
+
 #include <stdio.h>
 #include <math.h>
 
