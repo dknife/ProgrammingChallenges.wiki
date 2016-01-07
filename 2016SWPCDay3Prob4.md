@@ -29,37 +29,39 @@ i, j는 모두 0에서 n-1까지의 범위에 있으며, r은 1보다 큰 양의
 
 ### 입력
 
-How many cities? 6
+How many cities? 10
 
-How many roads? 8
+How many roads? 14
 
 Input road 1: 0 1 1
 
-Input road 2: 1 2 30
+Input road 2: 1 2 2
 
-Input road 3: 2 3 5
+Input road 3: 0 1 3
 
-Input road 4: 3 4 6
+Input road 4: 5 4 4
 
-Input road 5: 4 5 40
+Input road 5: 2 5 5
 
-Input road 6: 5 0 20
+Input road 6: 2 3 6
 
-Input road 7: 2 5 2
+Input road 7: 3 4 7
 
-Input road 8: 1 4 10
+Input road 8: 0 3 8
+
+Input road 8: 1 6 9
+
+Input road 8: 4 7 10
+
+Input road 8: 5 7 11
+
+Input road 8: 5 8 12
+
+Input road 8: 8 7 13
+
+Input road 8: 7 9 14
 
 
 
 ### 출력
-
-0 1
-
-2 5
-
-2 3
-
-3 4
-
-1 4
 
