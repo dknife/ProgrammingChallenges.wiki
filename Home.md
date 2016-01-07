@@ -34,7 +34,7 @@
 
 ####[[문제설명 보기|2016SWPCDay4Prob4]]
 
-[[풀이 4-4A. 구현결과|2016SWPCDay4Sol4A]] - 수업 이후에 풀이 업로드 예정
+[[풀이 4-4A. 구현결과|2016SWPCDay4Sol4A]]
 
 ### 문제 5. 체스판 위의 개미 (Ant on a Chessboard)
 
