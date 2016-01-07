@@ -61,7 +61,7 @@ int main(void) {
     }
 
 	quickSort(road, 0, nRoads-1);
-	int nVisited = 0;
+	int nEdgeSelected= 0;
 	for(int i=0;i<nRoads;i++) {
 		int c1, c2;
 		c1 = road[i].city1;
@@ -69,14 +69,17 @@ int main(void) {
 		if( group[c1]==0 && group[c2]==0) {
 			group[c1] = group[c2] = ++curGroup; 
 			printf("(%d %d) %d\n", c1, c2, road[i].risk);
+			nEdgeSelected++;
 		}
 		else if( group[c1]==0 && group[c2]!=0) {
 			group[c1] = group[c2];
 			printf("(%d %d) %d\n", c1, c2, road[i].risk);
+			nEdgeSelected++;
 		}
 		else if( group[c1]!=0 && group[c2]==0) {
 			group[c2] = group[c1];
 			printf("(%d %d) %d\n", c1, c2, road[i].risk);
+			nEdgeSelected++;
 		}
 		else if( group[c1]!=group[c2] ) {
 			int low = min(group[c1], group[c2]);
@@ -85,7 +88,9 @@ int main(void) {
 				if(group[city]==low) group[city] = high;
 			}
 			printf("(%d %d) %d\n", c1, c2, road[i].risk);
+			nEdgeSelected++;
 		}
+		if(nEdgeSelected==nCities-1) break;
 	}
 
 }
