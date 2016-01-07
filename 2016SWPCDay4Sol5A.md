@@ -1,3 +1,4 @@
+``` c++
 #include <stdio.h>
 #include <math.h>
 
@@ -29,3 +30,4 @@ int main(void) {
 	Loc location = AntOnAChessBoard(move);
 	printf("Alice is going to be at (%d, %d)\n", location.x, location.y);	
 }
+```
