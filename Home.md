@@ -14,6 +14,8 @@
 
 [[풀이 5-1A. 최장 공통 부분열의 길이만 찾아내는 방법|2016SWPCDay5Sol1A]]
 
+[[풀이 5-1B. 최장 공통 부분열을 출력하는 방법|2016SWPCDay5Sol1B]]
+
 ### 문제 2. 서로 다른 부분열 (Distinct subsequences)
 
 ####[[문제설명 보기|2016SWPCDay5Prob2]]
