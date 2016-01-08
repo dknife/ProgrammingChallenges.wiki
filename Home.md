@@ -22,12 +22,12 @@
 
 ### 문제 3. 여행(Adventures in Moving)
 
-####[[문제설명 보기|2016SWPCDay5Prob2]]
+####[[문제설명 보기|2016SWPCDay5Prob3]]
 
 
 ### 문제 4. 신입생 관리(Herding Frosh)
 
-####[[문제설명 보기|2016SWPCDay5Prob2]]
+####[[문제설명 보기|2016SWPCDay5Prob4]]
 
 
 -------------------------
