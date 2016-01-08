@@ -6,7 +6,7 @@
 
 ## Day 5 - 동적 계획법
 
-[5일차 강의노트]()
+[5일차 강의노트](https://github.com/dknife/ProgrammingChallenges/raw/master/LectureNotes/day5.pptx)
 
 ### 문제 1. 최장 공통 부분열(longest common subsequence)
 
